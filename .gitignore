@@ -1,6 +1,7 @@
 /node_modules/
 /dist/
 /data/
+package-lock.json
 .DS_Store
 *.log
 biren-quna-dist.zip
